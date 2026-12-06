@@ -40,7 +40,6 @@ The purpose is not simply to obtain an AI-generated answer, but to analyse how c
 
 ### 1. Project Title and Problem Statement
 
-> *Replace with your own project details. The example below follows the sample problem given in the experiment.*
 
 **Project Title:** AI-Based Crop Disease Detection Using Computer Vision
 
@@ -109,7 +108,6 @@ mitigation.
 
 ### 5. AI-Generated Outputs (Summary)
 
-> *Paste your actual ChatGPT responses here. Short sample summaries are shown below.*
 
 | Prompt | Summary of ChatGPT Output |
 |---|---|
@@ -137,7 +135,6 @@ mitigation.
 
 ### Comparison Table (sample scores)
 
-> The scores below are illustrative sample values. Replace them with your own evaluation.
 
 | Prompt | Relevance | Accuracy | Completeness | Clarity | Feasibility | Usefulness | Total /30 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
